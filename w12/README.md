@@ -1,3 +1,5 @@
+使用ChatGPT完成
+
 # nand2tetris Project 11 — Jack Compiler（第 12 週）
 
 ## 專案說明

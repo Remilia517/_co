@@ -1,0 +1,11 @@
+function Sys.init 0
+
+push constant 10
+push constant 20
+
+call SimpleFunction.add 2
+
+pop temp 0
+
+label END
+goto END

@@ -1,0 +1,15 @@
+push constant 10
+pop temp 0
+push temp 0
+
+push constant 21
+pop pointer 0
+push pointer 0
+
+push constant 22
+pop pointer 1
+push pointer 1
+
+push constant 23
+pop static 0
+push static 0
